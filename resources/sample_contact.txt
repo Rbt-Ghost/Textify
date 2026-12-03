@@ -1,0 +1,18 @@
+SAMPLE DOCUMENT — SYNTHETIC TEST DATA
+
+Name: Alex Example
+Email: alex.example@example.com
+Phone: +40 721 000 001
+Date: 03.12.2026
+Website: https://example.com/contact
+ID number: 123456789012
+CUI: RO99999999
+Invoice number: TEST-2026-001
+Amount due: 1.250,50 RON
+alex.example@example.com
+lex.example@example.com
+
+The word banana appears in this sentence for search testing.
+aex.example@example.com
+who.example@gmail.com
+awr?1x.example@usv.com jogndoe@test.com
